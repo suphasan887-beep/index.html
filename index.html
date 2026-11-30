@@ -465,6 +465,29 @@ body::before { filter: none !important; transform: translateZ(0); will-change: t
 @media (max-width: 768px) {
   #dashboard-view .rounded-3xl::after { animation: none !important; display: none !important; }
 }
+
+        /* ===== ปิดเอฟเฟกต์ทั้งหมดให้เว็บลื่น ===== */
+
+/* ปิดการเบลอภาพพื้นหลัง */
+body::before {
+  filter: none !important;
+  -webkit-filter: none !important;
+  transform: none !important;
+}
+
+/* ปิดแสงวาบผ่านการ์ด (ทุกขนาดจอ) */
+#dashboard-view .rounded-3xl::after {
+  display: none !important;
+  animation: none !important;
+}
+
+/* ปิดเอฟเฟกต์ฟุ้ง/เรืองแสง: โลโก้, ปุ่มสร้างสคริปต์, ละอองแสง, เม็ดฟิล์ม, ขอบมืด */
+#site-logo { animation: none !important; filter: none !important; }
+.sg-fab { animation: none !important; }
+#cine-fx { display: none !important; }
+
+/* ปิดแอนิเมชันเด้งขึ้นตอนเข้าหน้า */
+#dashboard-view > div.max-w-md > * { animation: none !important; }
     </style>
 </head>
 <body id="main-bg" class="bg-slate-950 min-h-screen flex items-center justify-center p-4 text-white transition-colors duration-700 overflow-hidden relative">
