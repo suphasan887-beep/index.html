@@ -693,7 +693,15 @@ a[class*="active:scale-95"] {
          class="block w-full object-cover" style="aspect-ratio:11/6"
          onerror="this.style.display='none'">
 </a>
-            
+
+
+                        <!-- ===== แบนเนอร์ การ์ดใหม่ 2 ===== -->
+<a id="new-banner-2" href="https://chadooo2555-alt.github.io/index.html/"
+   class="block mt-3 w-full rounded-3xl overflow-hidden border-2 border-white/90 bg-slate-900/60 shadow-lg active:scale-95 transition">
+    <img src="https://i.ibb.co/d0fnzhRc/15330.png" alt="การ์ดใหม่ 2"
+         class="block w-full object-cover" style="aspect-ratio:11/6"
+         onerror="this.style.display='none'">
+</a>
         </div>
     </div>
 
@@ -1961,7 +1969,7 @@ document.addEventListener('click', async function (e) {
 
         // แบนเนอร์ จำหน่ายไอดีเกม: กดแล้วส่งโทเค็นไปกับลิงก์
 document.addEventListener('click', async function (e) {
-    const banner = e.target.closest ? e.target.closest('#game-id-banner, #roblox-banner, #clan-banner, #apps-banner, #tools-banner, #new-banner') : null;
+    const banner = e.target.closest ? e.target.closest('#game-id-banner, #roblox-banner, #clan-banner, #apps-banner, #tools-banner, #new-banner, #new-banner-2') : null;
     if (!banner) return;
     e.preventDefault();
     let url = banner.getAttribute('href');
